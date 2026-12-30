@@ -82,6 +82,7 @@ public final class LightingPlugin extends JavaPlugin implements Listener {
         pm.registerEvents(registry, this);
         pm.registerEvents(wandListener, this);
         pm.registerEvents(pack, this);
+        fi.alavesa.lighting.pack.PackCombinerHook.bridgeStatus(this, fi.alavesa.lighting.pack.PackService.PACK_ID);
         pm.registerEvents(blocks, this);
         pm.registerEvents(flashlights, this);
         pm.registerEvents(this, this);

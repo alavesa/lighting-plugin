@@ -3,7 +3,7 @@ version: '${version}'
 main: fi.alavesa.lighting.LightingPlugin
 api-version: '26.2'
 description: Coloured lights (no shaders), flashlights and the Lighting Wand
-softdepend: [Firearms]
+softdepend: [Firearms, PackCombiner]
 author: Piia Alavesa
 website: https://github.com/alavesa/lighting-plugin
 
